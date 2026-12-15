@@ -1,4 +1,6 @@
-# Information System Audit (Audit Sistem Informasi)
+<p align="center">
+  <b>Information System Audit (Audit Sistem Informasi)</b>
+</p>
 
 Repositori ini berisi rangkuman materi, kerangka kerja, checklist, dan contoh studi kasus seputar **Audit Sistem Informasi (IS Audit)**.
 
