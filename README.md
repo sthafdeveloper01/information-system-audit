@@ -25,3 +25,5 @@ Repositori ini berisi rangkuman materi, kerangka kerja, checklist, dan contoh st
 - **COBIT** (Control Objectives for Information and Related Technologies)
 - **ISO/IEC 27001** (Information Security Management)
 - **NIST Cybersecurity Framework**
+
+---
