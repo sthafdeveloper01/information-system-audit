@@ -1,5 +1,7 @@
 # Tahapan Pelaksanaan IS Audit
 
+---
+
 Pelaksanaan audit sistem informasi umumnya mengikuti lima tahapan utama agar hasilnya objektif dan terdokumentasi dengan baik.
 
 ## 1. Perencanaan Audit (Audit Planning)
@@ -23,3 +25,5 @@ Pelaksanaan audit sistem informasi umumnya mengikuti lima tahapan utama agar has
 
 ## 5. Tindak Lanjut (Follow-Up)
 - Memantau apakah pihak manajemen sudah menerapkan rekomendasi perbaikan sesuai tenggat waktu yang disepakati.
+
+---
