@@ -1,5 +1,7 @@
 # Kerangka Kerja (Framework) IS Audit
 
+---
+
 Auditor menggunakan standar internasional sebagai tolok ukur penilaian agar evaluasi berjalan konsisten.
 
 ## 1. COBIT (Control Objectives for Information and Related Technologies)
@@ -13,3 +15,5 @@ Auditor menggunakan standar internasional sebagai tolok ukur penilaian agar eval
 ## 3. NIST Cybersecurity Framework
 - Dikembangkan oleh National Institute of Standards and Technology (AS).
 - Mengelompokkan aktivitas keamanan siber ke dalam fungsi utama: *Govern, Identify, Protect, Detect, Respond,* dan *Recover*.
+
+---
