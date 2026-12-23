@@ -1,5 +1,7 @@
 # Studi Kasus: Audit Sistem Aplikasi Keuangan Internal
 
+---
+
 ## Latar Belakang
 PT Maju Bersama menggunakan aplikasi berbasis web untuk memproses pengajuan dan pencairan dana operasional harian. Manajemen meminta dilakukan audit sistem informasi setelah ditemukan selisih pencatatan kas kecil pada kuartal sebelumnya.
 
@@ -24,3 +26,5 @@ PT Maju Bersama menggunakan aplikasi berbasis web untuk memproses pengajuan dan 
 
 ## Kesimpulan Studi Kasus
 Aplikasi belum memiliki kontrol internal yang memadai untuk mencegah kesalahan transaksi dan kehilangan data. Penerapan pemisahan hak akses serta perbaikan manajemen *backup* menjadi prioritas utama perbaikan.
+
+---
